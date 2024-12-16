@@ -1,0 +1,1 @@
+ https://gorilla-kiwami.github.io/maniakyo/
